@@ -6,8 +6,8 @@
 <h1 align="center">Project Janus</h1>
 
 <p align="center">
-  <b>A wireless room climate controller built on two Arduino MEGA boards.</b><br>
-  Use it from the keypad, from a phone over Bluetooth, or from any browser on the same Wi-Fi.
+  <b>A real-life IoT system for a smart room. Wireless, and controlled from your phone.</b><br>
+  Give it power, connect your phone over Bluetooth, and control the room. No laptop needed.
 </p>
 
 <p align="center">
@@ -29,20 +29,35 @@
 <p align="center">
   <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531556398535712768/"><b>LinkedIn post, part 1</b></a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531566650865725441/"><b>LinkedIn post, part 2</b></a> &nbsp;|&nbsp;
+  <a href="https://www.linkedin.com/feed/update/urn:li:activity:7544856739087806464/"><b>LinkedIn post, part 3</b></a> &nbsp;|&nbsp;
   <a href="https://www.linkedin.com/in/vasukumar-patel/details/projects/"><b>LinkedIn project</b></a> &nbsp;|&nbsp;
   <a href="https://vasupatel.vercel.app/#projects"><b>Portfolio</b></a>
 </p>
 
 ## What is it?
 
-Janus watches a room and controls a fan.
+**Janus is a real, working IoT system for a smart room.** Its sensors watch the room, it decides what to do, and it acts by itself. You control it from your phone.
 
-- The fan runs only when **someone is in the room** and the room is **too warm**.
-- If a hand comes **closer than 20 cm**, the fan stops at once and a melody plays.
-- When it gets dark, the system changes to **night mode** by itself.
-- You can change the temperature from your phone or laptop **while it is running**. No restart.
+**It only needs power.** Plug the two boards into two phone chargers and log in on the keypad. From then on, your phone is the remote control. No laptop, and no cable to the phone.
 
-One board looks at the user. The other board looks at the room. That is why the project has the name of Janus, the Roman god with two faces.
+| Use it from | Connection | What you can do |
+|---|---|---|
+| **Your phone** | Bluetooth | Start, stop or restart it, ask for the live status, change the temperature, set the passcode |
+| **Any browser** | Wi-Fi | Watch the live data from another room, and control it too. Several people can watch at the same time. One computer runs the dashboard |
+| **The keypad and screen** | On the board | Log in and type the first temperature |
+
+**What it does by itself:**
+
+- It cools the room only when **someone is there** and it is **too warm**.
+- It stops the fan when a hand is **closer than 20 cm**, and plays a melody.
+- It changes to **night mode** when the room gets dark.
+- It turns everything off if the two boards lose contact for 5 seconds.
+
+You can change the temperature **while it is running**. No reset and no restart.
+
+**In real life,** smart buildings cool only the rooms where people are, and machines stop before an accident. Janus does the same in one room.
+
+**Why the name?** Janus is the Roman god of doors, and he has two faces. One board faces you, the other board faces the room. Bluetooth and Wi-Fi are the doors that let your phone and the dashboard in.
 
 <p align="center">
   <img src="docs/images/system-overview.png" alt="System overview. The keypad, a phone over Bluetooth and a web browser over Wi-Fi talk to MEGA-1. MEGA-1 talks to MEGA-2 over I2C every second. MEGA-2 reads the sensors and runs the fan, LEDs, melody and LCD." width="820">
@@ -54,7 +69,7 @@ One board looks at the user. The other board looks at the room. That is why the 
   <tr>
     <td width="33%" valign="top"><a href="https://vasupatel.vercel.app/assets/video/janus-part1-demo.mp4"><img src="docs/images/video-1-demo.jpg" alt="The real system on a table: two Arduino boards, a keypad, two screens, a yellow fan and a phone" width="100%"></a><br><b>1. The real demo</b> (13:24)<br>Does it work?<br><br>Yes. See the login, the fan, night mode, the phone and the dashboard.<br><br><a href="https://vasupatel.vercel.app/assets/video/janus-part1-demo.mp4">Video</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531556398535712768/">Post</a></td>
     <td width="33%" valign="top"><a href="https://vasupatel.vercel.app/assets/video/janus-part2-inside.mp4"><img src="docs/images/video-2-inside.jpg" alt="The two boards from above with all wires, sensors, displays and the battery" width="100%"></a><br><b>2. Hardware and software</b> (8:11)<br>What is inside?<br><br>The boards, the sensors and the ideas in the code.<br><br><a href="https://vasupatel.vercel.app/assets/video/janus-part2-inside.mp4">Video</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531566650865725441/">Post</a></td>
-    <td width="33%" valign="top"><a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4"><img src="docs/images/video-3-3d.jpg" alt="The same system in 3D. Two phone chargers give the power and it glows inside the cables" width="100%"></a><br><b>3. Inside the wires, in 3D</b> (9:01)<br>How does the data move?<br><br>Follow one message from the phone, through the wires, to the fan.<br><br><a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4">Video</a> &nbsp;·&nbsp; <a href="Photoes%26Video%26Diagram/Project_Janus_3D.mp4">Full quality file</a></td>
+    <td width="33%" valign="top"><a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4"><img src="docs/images/video-3-3d.jpg" alt="The same system in 3D. Two phone chargers give the power and it glows inside the cables" width="100%"></a><br><b>3. Inside the wires, in 3D</b> (9:01)<br>How does the data move?<br><br>Follow one message from the phone, through the wires, to the fan.<br><br><a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4">Video</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7544856739087806464/">Post</a></td>
   </tr>
 </table>
 
@@ -65,23 +80,23 @@ Click a picture to watch the video.
 **Click a title to open it.** At the end of each part, click **Close this section** ▲.
 
 <details id="part-1" name="part-1">
-<summary><b>1. See it working</b> &nbsp;·&nbsp; photos of the real build</summary>
+<summary><b>1. See it working</b> &nbsp;·&nbsp; the real system, step by step</summary>
 <br>
 
-All pictures are from the real build.
+All photos show the real system. First you control it without a cable, then it works by itself.
 
 <table>
   <tr>
-    <td width="50%" valign="top"><img src="docs/images/motion.jpg" alt="Four yellow LEDs are on and LCD 2 shows Set 30.0 and Room Temp 23" width="100%"><br><b>Motion.</b> Someone is in the room. The yellow LEDs turn on and LCD #2 shows the room temperature.</td>
-    <td width="50%" valign="top"><img src="docs/images/fan-running.jpg" alt="The yellow fan is spinning" width="100%"><br><b>Fan.</b> The room is warmer than the target, so the fan runs.</td>
+    <td width="50%" valign="top"><img src="docs/images/phone-status.jpg" alt="Phone terminal app with the answer to the STATUS command" width="100%"><br><b>1. Your phone, over Bluetooth.</b> Send <code>STATUS</code> and the answer comes back: temperature, humidity, fan and movement. No laptop.</td>
+    <td width="50%" valign="top"><img src="docs/images/dashboard.jpg" alt="Node-RED dashboard with temperature 23, humidity 28, fan on, history chart and four buttons" width="100%"><br><b>2. Any browser, over Wi-Fi.</b> The dashboard shows live values, a history chart and four buttons. The second device needs no cable and nothing to install.</td>
   </tr>
   <tr>
-    <td valign="top"><img src="docs/images/safety-stop.jpg" alt="A hand is in front of the distance sensor" width="100%"><br><b>Safety stop.</b> A hand is too close. The fan stops and the melody plays.</td>
-    <td valign="top"><img src="docs/images/night-mode.jpg" alt="Four red LEDs are on and LCD 2 shows Night Mode 22" width="100%"><br><b>Night mode.</b> It is dark. The red LEDs turn on and the target becomes 22 °C.</td>
+    <td valign="top"><img src="docs/images/motion.jpg" alt="Four yellow LEDs are on and LCD 2 shows Set 30.0 and Room Temp 23" width="100%"><br><b>3. You walk in.</b> The motion sensor sees you. The yellow LEDs turn on and the screen shows the room temperature.</td>
+    <td valign="top"><img src="docs/images/fan-running.jpg" alt="The yellow fan is spinning" width="100%"><br><b>4. The room is too warm.</b> The fan starts by itself. When the room is cool again, or when everybody leaves, it stops.</td>
   </tr>
   <tr>
-    <td valign="top"><img src="docs/images/dashboard.jpg" alt="Node-RED dashboard with temperature 23, humidity 28, fan on, history chart and four buttons" width="100%"><br><b>Dashboard.</b> Live values, a history chart and four buttons in the browser.</td>
-    <td valign="top"><img src="docs/images/phone-status.jpg" alt="Phone terminal app with the answer to the STATUS command" width="100%"><br><b>Phone.</b> The answer to the <code>STATUS</code> command over Bluetooth.</td>
+    <td valign="top"><img src="docs/images/safety-stop.jpg" alt="A hand is in front of the distance sensor" width="100%"><br><b>5. A hand comes too close.</b> The fan stops before it can hurt a finger, and a melody plays.</td>
+    <td valign="top"><img src="docs/images/night-mode.jpg" alt="Four red LEDs are on and LCD 2 shows Night Mode 22" width="100%"><br><b>6. It gets dark.</b> Night mode starts. The red LEDs turn on and the target becomes 22 °C.</td>
   </tr>
 </table>
 
@@ -96,19 +111,49 @@ Still open? Your browser is an older one. [Go to the title](#part-1) and click i
 </details>
 
 <details id="part-2" name="part-2">
-<summary><b>2. What it does</b> &nbsp;·&nbsp; all modes in one table</summary>
+<summary><b>2. What it does</b> &nbsp;·&nbsp; from your phone, and by itself</summary>
 <br>
 
-| Mode | When it starts | What happens |
+#### How you use it
+
+1. **Give it power.** Two phone chargers run the two boards. The fan motor has its own 9 V battery.
+2. **Log in on the keypad.** Type your 4-digit passcode two times.
+3. **Type the temperature.** `235` and `#` means 23.5 °C.
+4. **Send `START` from your phone**, or press the Start button. Now it works by itself.
+
+You set the passcode one time, from your phone. It stays saved when the power goes off.
+
+#### What you can do from your phone
+
+| You want to | Send this over Bluetooth |
+|---|---|
+| Turn it on or off | `START` or `STOP` |
+| See what is happening now | `STATUS` |
+| Change the temperature while it runs | `TEMP:200` for 20.0 °C |
+| Set a new passcode | `SET_PASS:` and 4 digits |
+| Go back to the first screen | `RESTART` |
+
+The dashboard can send the same commands. The phone and the laptop work **at the same time**, because Bluetooth has its own serial port.
+
+#### What it does by itself
+
+| Mode | When | What happens |
 |---|---|---|
-| **Login** | Power on | Type the 4-digit passcode two times on the keypad. It must be the saved one. Then display #1 flashes for 5 seconds and the buzzer beeps for 1 second. |
-| **Temperature** | Login is OK | Type 3 digits and `#`. For example, `235` means 23.5 °C. LCD #1 shows it in °C and °F. The range is 10.0 to 40.0 °C. |
-| **Start** | Start button, phone or dashboard | MEGA-1 tells MEGA-2 to turn on and sends the target temperature. |
-| **Motion** | The PIR sensor sees movement | The 4 yellow LEDs turn on. Temperature and humidity are read every 2 seconds. |
-| **Cooling** | Motion, and the room is warmer than the target | The fan runs. Display #2 counts the running time in seconds. |
+| **Motion** | Someone is in the room | The 4 yellow LEDs turn on. Temperature and humidity are read every 2 seconds. |
+| **Cooling** | Someone is there and it is warmer than the target | The fan runs. Display #2 counts the running time in seconds. |
 | **Safety stop** | Something is closer than 20 cm | The fan stops and the melody plays. The fan starts again when the object is farther than 22 cm. |
 | **Night** | The room is dark | The 4 red LEDs turn on and the target becomes 22.0 °C. In the light, your own temperature comes back. |
-| **Lost link** | MEGA-2 hears nothing from MEGA-1 for 5 seconds | MEGA-2 turns the fan, the LEDs, the melody and its LCD off. |
+| **Lost link** | MEGA-2 hears nothing from MEGA-1 for 5 seconds | The fan, the LEDs, the melody and LCD #2 turn off. |
+
+#### What is special inside
+
+- **Safe pins:** four LEDs share one pin, with the right resistors.
+- **Small memory, used well:** every number gets the smallest data type that fits.
+- **Three memories:** Flash for fixed text, SRAM for live values, EEPROM for the passcode.
+- **Code in small files:** every job has its own header file.
+- **Tested first:** circuits were tried in Tinkercad before the real wiring.
+
+All ten points from the slides are in [part 4](#part-4).
 
 <details name="part-2">
 <summary><b>Close this section</b> ▲</summary>
@@ -607,7 +652,7 @@ Still open? Your browser is an older one. [Go to the title](#part-12) and click 
 |---|---|---|
 | 1. The real demo | [Watch](https://vasupatel.vercel.app/assets/video/janus-part1-demo.mp4) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531556398535712768/) |
 | 2. Hardware and software | [Watch](https://vasupatel.vercel.app/assets/video/janus-part2-inside.mp4) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531566650865725441/) |
-| 3. Inside the wires, in 3D | [Watch](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4) | |
+| 3. Inside the wires, in 3D | [Watch](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7544856739087806464/) |
 
 **More about the project**
 
