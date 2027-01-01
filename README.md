@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="docs/images/banner.png" alt="Project Janus. Multi-sensor monitoring and control system using Arduino MEGA, with Bluetooth mobile control and wireless Wi-Fi monitoring. By Vasu Patel and Phuong Lam Tran." width="100%">
+  <a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4"><img src="docs/images/janus-head.gif" alt="Project Janus, moving picture. A glass head turns. The left half is orange and the right half is blue. Wires grow around it and write Project Janus. Two boards, one smart room." width="49%"></a>
+  <a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4"><img src="docs/images/janus-wires.gif" alt="Project Janus, moving picture. Orange and blue wires draw two faces around two Arduino MEGA boards. One face sees you, one face sees the room." width="49%"></a>
 </p>
 
 <h1 align="center">Project Janus</h1>
@@ -18,7 +19,8 @@
 </p>
 
 <p align="center">
-  <a href="Photoes%26Video%26Diagram"><b>Demo video</b></a> &nbsp;|&nbsp;
+  <a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4"><b>3D video</b></a> &nbsp;|&nbsp;
+  <a href="https://vasupatel.vercel.app/assets/video/janus-part1-demo.mp4"><b>Real demo</b></a> &nbsp;|&nbsp;
   <a href="ProjectJanus.pptx"><b>Slides</b></a> &nbsp;|&nbsp;
   <a href="Project_Janus_Report.docx"><b>Report</b></a> &nbsp;|&nbsp;
   <a href="Photoes%26Video%26Diagram/circuit.png"><b>Circuit</b></a>
@@ -46,12 +48,24 @@ One board looks at the user. The other board looks at the room. That is why the 
   <img src="docs/images/system-overview.png" alt="System overview. The keypad, a phone over Bluetooth and a web browser over Wi-Fi talk to MEGA-1. MEGA-1 talks to MEGA-2 over I2C every second. MEGA-2 reads the sensors and runs the fan, LEDs, melody and LCD." width="820">
 </p>
 
+## The project in three videos
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><a href="https://vasupatel.vercel.app/assets/video/janus-part1-demo.mp4"><img src="docs/images/video-1-demo.jpg" alt="The real system on a table: two Arduino boards, a keypad, two screens, a yellow fan and a phone" width="100%"></a><br><b>1. The real demo</b> (13:24)<br>Does it work?<br><br>Yes. See the login, the fan, night mode, the phone and the dashboard.<br><br><a href="https://vasupatel.vercel.app/assets/video/janus-part1-demo.mp4">Video</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531556398535712768/">Post</a></td>
+    <td width="33%" valign="top"><a href="https://vasupatel.vercel.app/assets/video/janus-part2-inside.mp4"><img src="docs/images/video-2-inside.jpg" alt="The two boards from above with all wires, sensors, displays and the battery" width="100%"></a><br><b>2. Hardware and software</b> (8:11)<br>What is inside?<br><br>The boards, the sensors and the ideas in the code.<br><br><a href="https://vasupatel.vercel.app/assets/video/janus-part2-inside.mp4">Video</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/feed/update/urn:li:activity:7531566650865725441/">Post</a></td>
+    <td width="33%" valign="top"><a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4"><img src="docs/images/video-3-3d.jpg" alt="The same system in 3D. Two phone chargers give the power and it glows inside the cables" width="100%"></a><br><b>3. Inside the wires, in 3D</b> (9:01)<br>How does the data move?<br><br>Follow one message from the phone, through the wires, to the fan.<br><br><a href="https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4">Video</a> &nbsp;·&nbsp; <a href="Photoes%26Video%26Diagram/Project_Janus_3D.mp4">Full quality file</a></td>
+  </tr>
+</table>
+
+Click a picture to watch the video.
+
 ## Read more
 
 **Click a title to open it.** At the end of each part, click **Close this section** ▲.
 
 <details id="part-1" name="part-1">
-<summary><b>1. See it working</b> &nbsp;·&nbsp; photos and demo video</summary>
+<summary><b>1. See it working</b> &nbsp;·&nbsp; photos of the real build</summary>
 <br>
 
 All pictures are from the real build.
@@ -71,12 +85,7 @@ All pictures are from the real build.
   </tr>
 </table>
 
-**Demo video:** [open the video folder](Photoes%26Video%26Diagram). The video file is big, so download it to watch it.
-
-**Videos on LinkedIn:**
-
-- [Part 1: Full system demo](https://www.linkedin.com/feed/update/urn:li:activity:7531556398535712768/)
-- [Part 2: Inside the hardware and software](https://www.linkedin.com/feed/update/urn:li:activity:7531566650865725441/)
+**Videos:** all three are in [The project in three videos](#the-project-in-three-videos).
 
 <details name="part-1">
 <summary><b>Close this section</b> ▲</summary>
@@ -183,20 +192,20 @@ Still open? Your browser is an older one. [Go to the title](#part-3) and click i
 <summary><b>4. Ten extra features</b> &nbsp;·&nbsp; with the slides</summary>
 <br>
 
-These ten things make the project more than a simple fan controller.
+These ten things make the project more than a simple fan controller. Click a time to see that part in the 3D video.
 
-| | Feature | In short |
-|---|---|---|
-| 1 | **Bluetooth link** | An HC-08 module on MEGA-1 receives commands and sends answers. |
-| 2 | **Four LEDs on one pin** | The 4 red LEDs share pin D35 and stay under the safe current. |
-| 3 | **Live temperature change** | New target from the phone, the dashboard or key `A`. No restart. |
-| 4 | **Phone control** | Start, stop, reset and check the system without a laptop. |
-| 5 | **Code in small files** | Each job has its own `.h` file, so it is easy to find and change. |
-| 6 | **Tested in Tinkercad first** | Circuits were simulated before the real wiring. |
-| 7 | **Second serial port** | `SoftwareSerial` makes a port on A14 and A15 for Bluetooth. USB stays free for Node-RED, so the phone and the laptop work at the same time. |
-| 8 | **Fixed-size data types** | `uint8_t`, `int16_t` and others, so each variable uses only the memory it needs. |
-| 9 | **All three memories** | Flash for fixed text, SRAM for live values, EEPROM for the passcode. |
-| 10 | **Wireless dashboard** | One computer runs Node-RED. Every other device needs only a browser. |
+| | Feature | In short | 3D video |
+|---|---|---|:---:|
+| 1 | **Bluetooth link** | An HC-08 module on MEGA-1 receives commands and sends answers. | [1:20](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=80) |
+| 2 | **Four LEDs on one pin** | The 4 red LEDs share pin D35 and stay under the safe current. | [2:02](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=122) |
+| 3 | **Live temperature change** | New target from the phone, the dashboard or key `A`. No restart. | [2:33](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=153) |
+| 4 | **Phone control** | Start, stop, reset and check the system without a laptop. | [3:00](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=180) |
+| 5 | **Code in small files** | Each job has its own `.h` file, so it is easy to find and change. | [3:21](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=201) |
+| 6 | **Tested in Tinkercad first** | Circuits were simulated before the real wiring. | [3:42](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=222) |
+| 7 | **Second serial port** | `SoftwareSerial` makes a port on A14 and A15 for Bluetooth. USB stays free for Node-RED, so the phone and the laptop work at the same time. | [4:05](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=245) |
+| 8 | **Fixed-size data types** | `uint8_t`, `int16_t` and others, so each variable uses only the memory it needs. | [4:29](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=269) |
+| 9 | **All three memories** | Flash for fixed text, SRAM for live values, EEPROM for the passcode. | [5:04](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=304) |
+| 10 | **Wireless dashboard** | One computer runs Node-RED. Every other device needs only a browser. | [5:35](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4#t=335) |
 
 #### From the slides
 
@@ -329,9 +338,9 @@ Still open? Your browser is an older one. [Go to the title](#part-6) and click i
 
 **1. Get the files**
 
-Click **Code**, then **Download ZIP**. This is the easy way, and it does not download the big video.
+Click **Code**, then **Download ZIP**. This is the easy way, and it does not download the two big videos (1.4 GB).
 
-If you use git, you can skip the video like this:
+If you use git, you can skip the videos like this:
 
 ```powershell
 # Windows PowerShell
@@ -495,7 +504,9 @@ Still open? Your browser is an older one. [Go to the title](#part-9) and click i
 
 **Too much current from one pin**
 
-The 4 red LEDs share one pin. The Tinkercad simulator showed a warning with 220 Ω resistors.
+The 4 red LEDs share one pin. The Tinkercad simulator showed a warning with 220 Ω resistors: 29 mA, and the recommended limit is 20 mA.
+
+By the simple formula it is even more: 4 × (5 V - 2 V) / 220 Ω = 54 mA. The absolute limit of one pin is 40 mA. A real pin gives less than the formula, because its voltage drops when the current is high.
 
 <p align="center"><img src="docs/images/led-current-fix.png" alt="Two simulator pictures. With 220 ohm the simulator warns about 29 mA on one pin. With 660 ohm there is no warning." width="860"></p>
 
@@ -578,24 +589,30 @@ Still open? Your browser is an older one. [Go to the title](#part-12) and click 
 </details>
 
 <details id="part-13" name="part-13">
-<summary><b>13. Links and files</b> &nbsp;·&nbsp; LinkedIn, portfolio, slides and report</summary>
+<summary><b>13. Links and files</b> &nbsp;·&nbsp; videos, LinkedIn, portfolio, slides and report</summary>
 <br>
 
 | File | What is inside |
 |---|---|
 | [ProjectJanus.pptx](ProjectJanus.pptx) | Slides about the ten extra features |
 | [Project_Janus_Report.docx](Project_Janus_Report.docx) | Full report: design, code, tests |
-| [Photos, video and diagram folder](Photoes%26Video%26Diagram) | Demo video, two photos, circuit picture, Fritzing file |
+| [Photos, video and diagram folder](Photoes%26Video%26Diagram) | Two photos, circuit picture, Fritzing file and two big video files: [demo](Photoes%26Video%26Diagram/Janus.mp4) (986 MB) and [3D](Photoes%26Video%26Diagram/Project_Janus_3D.mp4) (371 MB) |
 | [Node-RED flow](Node_RED/Janus_Flows_Node-Red.json) | The dashboard. Import it in Node-RED |
 | [MegaMaster](MegaMaster) and [MegaSlave](MegaSlave) | Code for both boards |
 | [libraries](libraries) | The three libraries that the code needs |
+
+**Videos**
+
+| Part | Watch | LinkedIn |
+|---|---|---|
+| 1. The real demo | [Watch](https://vasupatel.vercel.app/assets/video/janus-part1-demo.mp4) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531556398535712768/) |
+| 2. Hardware and software | [Watch](https://vasupatel.vercel.app/assets/video/janus-part2-inside.mp4) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531566650865725441/) |
+| 3. Inside the wires, in 3D | [Watch](https://vasupatel.vercel.app/assets/video/janus-part3-3d.mp4) | |
 
 **More about the project**
 
 | Link | What is inside |
 |---|---|
-| [LinkedIn post, part 1](https://www.linkedin.com/feed/update/urn:li:activity:7531556398535712768/) | Full system demo |
-| [LinkedIn post, part 2](https://www.linkedin.com/feed/update/urn:li:activity:7531566650865725441/) | The hardware, the software and the real life connection |
 | [LinkedIn project](https://www.linkedin.com/in/vasukumar-patel/details/projects/) | Project Janus in the Projects section of the profile |
 | [Portfolio](https://vasupatel.vercel.app/#projects) | Project Janus with both videos |
 
